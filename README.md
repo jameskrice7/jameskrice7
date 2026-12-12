@@ -4,7 +4,7 @@
 - 💞️ I’m looking to collaborate on: quantitative work at the intersection of strategic environmental financial engineering and international climate governance.
 - 📫 How to reach me: james.k.rice@essex.ac.uk.
 - 😄 Pronouns: he/him/his.
-- ⚡ Fun fact: I love reading non-fiction; no its not boring! 
+- ⚡ Fun fact: I am an active skier, sailor, and mountain biker.
 
 <!---
 jameskrice7/jameskrice7 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
